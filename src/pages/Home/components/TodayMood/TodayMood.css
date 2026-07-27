@@ -1,0 +1,107 @@
+.today-mood {
+
+  padding: var(--space-5);
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-md);
+
+}
+
+.today-mood__title {
+  margin-bottom: var(--spacing-sm);
+  font-size: var(--font-size-lg);
+}
+
+.today-mood__subtitle {
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-text-secondary);
+}
+
+.today-mood__options {
+
+  display: grid;
+
+  grid-template-columns: repeat(5, 1fr);
+
+  gap: 6px;
+
+}
+
+.today-mood__options button {
+
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: var(--space-2);
+
+
+  padding: var(--space-3) 4px;
+
+
+  border: 1px solid transparent;
+
+  border-radius: var(--radius-md);
+
+
+  background: var(--color-background);
+
+
+  color: var(--color-text);
+
+
+  cursor: pointer;
+
+
+  font-size: 1.8rem;
+
+
+  transition:
+    transform .25s ease,
+    background .25s ease,
+    border-color .25s ease;
+
+}
+
+.today-mood__options button:hover {
+
+  transform: translateY(-4px);
+
+  border-color: rgba(139, 92, 246, .35);
+
+}
+
+.today-mood__options span {
+
+  font-size: .7rem;
+
+  white-space: nowrap;
+
+}
+
+.today-mood__options button.active {
+
+  transform: translateY(-5px);
+
+
+  background:
+    var(--color-primary-soft);
+
+
+  border-color:
+    var(--color-primary);
+
+
+  box-shadow:
+    0 0 20px rgba(139, 92, 246, .25);
+
+}

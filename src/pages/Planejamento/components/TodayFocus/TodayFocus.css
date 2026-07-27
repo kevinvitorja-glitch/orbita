@@ -1,0 +1,221 @@
+.today-focus-card {
+  padding: var(--spacing-lg, 24px);
+  border: 1px solid var(--color-border, #273244);
+  border-radius: var(--radius-lg, 20px);
+  background: var(--color-surface, #111827);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md, 16px);
+  border-left: 4px solid #8b5cf6;
+}
+
+.today-focus-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.today-focus-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.today-focus-icon {
+  padding: 10px;
+  background: rgba(139, 92, 246, 0.08);
+  color: #c4b5fd;
+  border-radius: var(--radius-md, 12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.today-focus-label {
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+  color: #c4b5fd;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.today-focus-heading {
+  margin: 0;
+  font-size: var(--font-size-lg, 20px);
+  color: var(--color-text-primary, #f8fafc);
+}
+
+.today-focus-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md, 12px);
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--color-text-secondary, #a1a1aa);
+  transition: all 0.2s ease;
+}
+
+.today-focus-card button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md, 12px);
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--color-text-secondary, #a1a1aa);
+  transition: all 0.2s ease;
+}
+
+.today-focus-toggle-btn:hover,
+.today-focus-card button:hover {
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.today-focus-toggle-btn.completed {
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: #34d399;
+}
+
+.today-focus-toggle-btn:hover {
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.today-focus-toggle-btn.completed {
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: #34d399;
+}
+
+.today-focus-box {
+  padding: 14px 16px;
+  border-radius: var(--radius-md, 12px);
+  border: 1px dashed var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.02);
+  cursor: pointer;
+  color: var(--color-text-primary, #f8fafc);
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.today-focus-box:hover {
+  border-color: #8b5cf6;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.today-focus-box.completed {
+  text-decoration: line-through;
+  color: var(--color-text-secondary, #a1a1aa);
+  opacity: 0.7;
+}
+
+.today-focus-form {
+  display: flex;
+  gap: 12px;
+}
+
+.today-focus-input {
+  flex: 1;
+  padding: 12px;
+  border-radius: var(--radius-md, 12px);
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--color-text-primary, #f8fafc);
+  font: inherit;
+  outline: none;
+}
+
+.today-focus-input:focus {
+  border-color: #8b5cf6;
+  outline: 2px solid rgba(139, 92, 246, 0.25);
+  outline-offset: 2px;
+}
+
+.today-focus-submit {
+  padding: 12px 20px;
+  background: #7c3aed;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-md, 12px);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.today-focus-submit:hover {
+  background: #8b5cf6;
+  transform: translateY(-1px);
+}
+
+/* Adicione ou atualize a classe do texto principal do foco */
+.today-focus-text, 
+.today-focus-content {
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px dashed transparent;
+}
+
+/* Quando o mouse passar por cima, mostra claramente que é interativo */
+.today-focus-text:hover,
+.today-focus-content:hover {
+  background: rgba(139, 92, 246, 0.06);
+  border-color: rgba(139, 92, 246, 0.3);
+  color: #c4b5fd;
+}
+
+/* Dica visual opcional: Adicionar um pequeno aviso ou ícone de edição ao passar o mouse */
+.today-focus-text:hover::after,
+.today-focus-content:hover::after {
+  content: " (clique para editar)";
+  font-size: 11px;
+  font-weight: 400;
+  color: #a1a1aa;
+  margin-left: 8px;
+  font-style: italic;
+}
+
+.today-focus-display {
+  padding: 14px 16px;
+  border-radius: var(--radius-md, 12px);
+  border: 1px dashed var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.02);
+  cursor: pointer;
+  color: var(--color-text-primary, #f8fafc);
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.today-focus-display:hover {
+  border-color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.06);
+  color: #c4b5fd;
+}
+
+.today-focus-display:hover::after {
+  font-size: 11px;
+  font-weight: 400;
+  color: #a1a1aa;
+  margin-left: 8px;
+  font-style: italic;
+}

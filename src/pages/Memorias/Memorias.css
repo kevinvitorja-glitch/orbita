@@ -1,0 +1,485 @@
+.memorias-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl, 32px);
+}
+
+.memorias-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.memorias-eyebrow {
+  margin: 0;
+  color: #a78bfa;
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+}
+
+.memorias-header h1 {
+  margin: 0;
+  color: var(--color-text-primary, #f8fafc);
+  font-size: var(--font-size-2xl, 32px);
+}
+
+.memorias-header > p:last-child {
+  max-width: 580px;
+  margin: 0;
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+.memorias-form-section,
+.memorias-list-section {
+  padding: var(--spacing-lg, 24px);
+  border: 1px solid var(--color-border, #273244);
+  border-radius: var(--radius-lg, 20px);
+  background: var(--color-surface, #111827);
+  box-shadow: var(--shadow-md);
+}
+
+.memorias-form-section h2,
+.memorias-section-title h2 {
+  margin: 0;
+  color: var(--color-text-primary, #f8fafc);
+  font-size: var(--font-size-lg, 20px);
+}
+
+.memorias-form-section > p,
+.memorias-section-title p {
+  margin: 6px 0 0;
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+.memorias-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-md, 16px);
+  margin-top: var(--spacing-lg, 24px);
+}
+
+.memorias-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--color-text-secondary, #a1a1aa);
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+}
+
+.memorias-text-field {
+  grid-column: 1 / -1;
+}
+
+.memorias-form input,
+.memorias-form select,
+.memorias-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid var(--color-border, #273244);
+  border-radius: var(--radius-md, 12px);
+  color: var(--color-text-primary, #f8fafc);
+  background: rgba(255, 255, 255, 0.04);
+  font: inherit;
+}
+
+.memorias-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.memorias-file-field {
+  justify-content: center;
+}
+
+.memorias-form input[type="file"] {
+  padding: 8px;
+  font-size: 12px;
+}
+
+.memorias-form input:focus,
+.memorias-form select:focus,
+.memorias-form textarea:focus {
+  border-color: #8b5cf6;
+  outline: 2px solid rgba(139, 92, 246, 0.25);
+  outline-offset: 2px;
+}
+
+.memorias-form button {
+  grid-column: 1 / -1;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: var(--radius-md, 12px);
+  color: #ffffff;
+  background: #7c3aed;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.memorias-form button:hover {
+  background: #8b5cf6;
+  transform: translateY(-1px);
+}
+
+.memorias-form button:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 3px;
+}
+
+.memorias-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.memorias-section-title > span {
+  padding: 8px 12px;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: var(--radius-md, 12px);
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.08);
+  font-size: var(--font-size-sm, 14px);
+}
+
+.memorias-list {
+  display: grid;
+  gap: 16px;
+  margin-top: var(--spacing-lg, 24px);
+}
+
+.memory-card {
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-md, 12px);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.memory-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 150px;
+  object-fit: cover;
+}
+
+.memory-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+}
+
+.memory-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--color-text-secondary, #a1a1aa);
+  font-size: var(--font-size-sm, 14px);
+}
+
+.memory-card-meta span {
+  color: #c4b5fd;
+}
+
+.memory-card-content p {
+  margin: 0;
+  color: var(--color-text-primary, #f8fafc);
+  line-height: 1.6;
+}
+
+.memorias-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: var(--spacing-lg, 24px);
+  padding: 36px 16px;
+  border: 1px dashed rgba(139, 92, 246, 0.35);
+  border-radius: var(--radius-md, 12px);
+  color: var(--color-text-secondary, #a1a1aa);
+  text-align: center;
+}
+
+.memorias-empty span {
+  font-size: 28px;
+}
+
+.memorias-empty h3,
+.memorias-empty p {
+  margin: 0;
+}
+
+.memorias-empty h3 {
+  color: var(--color-text-primary, #f8fafc);
+}
+
+@media (max-width: 680px) {
+  .memorias-page {
+    gap: var(--spacing-lg, 24px);
+  }
+
+  .memorias-form {
+    grid-template-columns: 1fr;
+  }
+
+  .memorias-section-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .memory-card {
+    grid-template-columns: 1fr;
+  }
+
+  .memory-card img {
+    max-height: 220px;
+  }
+
+  .memory-card-meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+.memorias-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--spacing-lg, 24px);
+}
+
+.memorias-filters button {
+  padding: 8px 12px;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: var(--radius-md, 12px);
+  color: var(--color-text-secondary, #a1a1aa);
+  background: rgba(255, 255, 255, 0.03);
+  font: inherit;
+  font-size: var(--font-size-sm, 14px);
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+.memorias-filters button:hover {
+  border-color: rgba(139, 92, 246, 0.55);
+  color: #c4b5fd;
+}
+
+.memorias-filters button.active {
+  border-color: #8b5cf6;
+  color: #ede9fe;
+  background: rgba(124, 58, 237, 0.22);
+}
+
+.memorias-filters button:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 3px;
+}
+
+.memory-card-content small {
+  color: var(--color-text-secondary, #a1a1aa);
+  font-size: var(--font-size-sm, 14px);
+}
+
+.memory-rating {
+  color: #facc15;
+  font-size: var(--font-size-sm, 14px);
+  letter-spacing: 1px;
+}
+
+.memorias-rating-guide {
+  padding: var(--spacing-lg, 24px);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: var(--radius-lg, 20px);
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(124, 58, 237, 0.16),
+      transparent 45%
+    ),
+    var(--color-surface, #111827);
+}
+
+.memorias-rating-guide h2 {
+  margin: 0;
+  color: var(--color-text-primary, #f8fafc);
+  font-size: var(--font-size-lg, 20px);
+}
+
+.memorias-rating-guide > p {
+  margin: 6px 0 0;
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+.memorias-rating-guide-list {
+  display: grid;
+  gap: 12px;
+  margin: var(--spacing-lg, 24px) 0;
+}
+
+.memorias-rating-guide-list div {
+  display: grid;
+  grid-template-columns: 145px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 12px;
+  border-radius: var(--radius-md, 12px);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.memorias-rating-guide-list strong {
+  color: #facc15;
+  letter-spacing: 1px;
+}
+
+.memorias-rating-guide-list span,
+.memorias-rating-guide > small {
+  color: var(--color-text-secondary, #a1a1aa);
+  line-height: 1.5;
+}
+
+@media (max-width: 680px) {
+  .memorias-rating-guide-list div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
+
+.memory-card {
+  position: relative; /* Necessário para ancorar o botão de favorito */
+}
+
+.memory-card-favorite-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(17, 24, 39, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+  z-index: 2;
+  backdrop-filter: blur(4px);
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.memory-card-favorite-btn:hover {
+  transform: scale(1.1);
+  background: rgba(17, 24, 39, 0.95);
+  border-color: rgba(139, 92, 246, 0.5);
+}
+
+.memory-card-favorite-btn.active {
+  background: rgba(124, 58, 237, 0.25);
+  border-color: #8b5cf6;
+}
+
+/* Força o tema escuro nas opções dos selects */
+select option {
+  background-color: #111827;
+  color: #f8fafc;
+  padding: 10px;
+}
+
+/* Grupo do campo de foto */
+.memorias-file-group {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.memorias-field-label {
+  color: var(--color-text-secondary, #a1a1aa);
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+}
+
+/* Botão customizado de upload de foto */
+.memorias-file-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  border: 1px dashed rgba(139, 92, 246, 0.4);
+  border-radius: var(--radius-md, 12px);
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.05);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.memorias-file-btn:hover {
+  background: rgba(139, 92, 246, 0.12);
+  border-color: #8b5cf6;
+  color: #ede9fe;
+}
+
+/* Container de ações do formulário (para acomodar Cancelar + Salvar) */
+.memorias-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 12px;
+}
+
+.memorias-form-actions button {
+  flex: 1;
+}
+
+.memorias-cancel-btn {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: var(--color-text-secondary, #a1a1aa) !important;
+}
+
+.memorias-cancel-btn:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #fff !important;
+}
+
+/* Ações no rodapé do card (Editar) */
+.memory-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.memory-action-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-sm, 8px);
+  color: var(--color-text-secondary, #a1a1aa);
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.memory-action-btn:hover {
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.memory-action-btn.delete:hover {
+  border-color: rgba(239, 68, 68, 0.5);
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.08);
+}

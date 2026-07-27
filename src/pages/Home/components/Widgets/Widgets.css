@@ -1,0 +1,289 @@
+.widgets {
+
+  margin-top: var(--space-5);
+
+  padding: var(--space-5);
+
+
+  background: var(--color-surface);
+
+
+  border: 1px solid var(--color-border);
+
+
+  border-radius: var(--radius-lg);
+
+
+  box-shadow: var(--shadow-md);
+
+}
+
+
+
+.widgets__title {
+
+  margin-bottom: var(--space-5);
+
+
+  font-size: 1.2rem;
+
+  font-weight: 600;
+
+}
+
+
+
+.widgets__grid {
+
+  display: grid;
+
+
+  grid-template-columns: repeat(2, 1fr);
+
+
+  gap: var(--space-3);
+
+}
+
+
+
+.widgets__card {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: var(--space-3);
+
+  padding: var(--space-4);
+
+  background:
+    var(--color-background);
+
+  border:
+    1px solid transparent;
+
+  border-radius:
+    var(--radius-md);
+
+  min-width: 0;
+
+}
+
+
+
+.widgets__card:hover {
+
+  transform: translateY(-3px);
+
+
+  border-color:
+
+    rgba(139, 92, 246, .35);
+
+}
+
+
+
+.widgets__card svg {
+
+  color:
+
+    var(--color-primary);
+
+}
+
+
+
+.widgets__content {
+
+  display: flex;
+
+  flex-direction: column;
+
+  min-width: 0;
+
+}
+
+
+
+.widgets__label {
+
+  font-size: .8rem;
+
+  color: var(--color-text-secondary);
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+}
+
+
+
+.widgets__value {
+
+  margin-top: 4px;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+}
+
+
+
+@media (min-width: 768px) {
+
+  .widgets__grid {
+
+    grid-template-columns: repeat(4, 1fr);
+
+  }
+
+}
+
+/* Feedback visual de clique nos cards */
+.widgets__card--clickable {
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.widgets__card--clickable:hover,
+.widgets__card--clickable:active {
+  transform: translateY(-2px);
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+/* Modal Overlay (Fundo escurecido) */
+.widget-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+/* Caixa do Modal */
+.widget-modal-content {
+  background: var(--color-surface, #18181b);
+  border: 1px solid var(--color-border, rgba(255, 255, 255, 0.1));
+  border-radius: 20px;
+  padding: 24px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+  animation: modalIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.widget-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary, #a1a1aa);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.widget-modal-body h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  color: var(--color-text-primary, #f8fafc);
+}
+
+.widget-modal-body p {
+  margin: 0 0 16px;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+/* Estilos de Opções de Humor */
+.widget-mood-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.widget-mood-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.widget-mood-btn.active {
+  border-color: #a78bfa;
+  background: rgba(167, 139, 250, 0.15);
+}
+
+.mood-emoji {
+  font-size: 1.5rem;
+}
+
+/* Estilos de Compromissos e Objetivos */
+.widget-detail-card {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.detail-time {
+  color: #a78bfa !important;
+  font-weight: 600;
+  margin-bottom: 4px !important;
+}
+
+.detail-title {
+  display: block;
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.widget-goals-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.widget-goals-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #f8fafc;
+}

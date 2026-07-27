@@ -1,0 +1,117 @@
+.habit-tracker-card {
+  padding: var(--spacing-lg, 24px);
+  border: 1px solid var(--color-border, #273244);
+  border-radius: var(--radius-lg, 20px);
+  background: var(--color-surface, #111827);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md, 16px);
+}
+
+.habit-tracker-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.habit-tracker-icon {
+  padding: 10px;
+  background: rgba(16, 185, 129, 0.08);
+  color: #34d399;
+  border-radius: var(--radius-md, 12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.habit-tracker-heading {
+  margin: 0;
+  font-size: var(--font-size-lg, 20px);
+  color: var(--color-text-primary, #f8fafc);
+}
+
+.habit-tracker-subtitle {
+  margin: 4px 0 0;
+  font-size: var(--font-size-sm, 14px);
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+.habit-items-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: var(--radius-md, 12px);
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.habit-item:hover {
+  border-color: rgba(16, 185, 129, 0.4);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.habit-item.completed {
+  background: rgba(16, 185, 129, 0.06);
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.habit-item-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.habit-checkbox {
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-sm, 8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.04);
+  transition: all 0.2s ease;
+  color: transparent;
+}
+
+.habit-item.completed .habit-checkbox {
+  background: #10b981;
+  border-color: #10b981;
+  color: white;
+}
+
+.habit-item-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-primary, #f8fafc);
+}
+
+.habit-item.completed .habit-item-title {
+  text-decoration: line-through;
+  color: var(--color-text-secondary, #a1a1aa);
+  opacity: 0.8;
+}
+
+.habit-streak-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+  color: #facc15;
+  background: rgba(250, 204, 21, 0.12);
+  padding: 6px 12px;
+  border-radius: 9999px;
+  border: 1px solid rgba(250, 204, 21, 0.25);
+}

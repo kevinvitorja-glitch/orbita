@@ -1,0 +1,197 @@
+.agenda-list-card {
+  padding: var(--spacing-lg, 24px);
+  border: 1px solid var(--color-border, #273244);
+  border-radius: var(--radius-lg, 20px);
+  background: var(--color-surface, #111827);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md, 16px);
+}
+
+.agenda-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.agenda-list-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.agenda-list-icon {
+  padding: 10px;
+  background: rgba(139, 92, 246, 0.08);
+  color: #c4b5fd;
+  border-radius: var(--radius-md, 12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.agenda-list-heading {
+  margin: 0;
+  font-size: var(--font-size-lg, 20px);
+  color: var(--color-text-primary, #f8fafc);
+}
+
+.agenda-list-subtitle {
+  margin: 4px 0 0;
+  font-size: var(--font-size-sm, 14px);
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+/* Botão "Novo Evento" */
+.agenda-list-add-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md, 12px);
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--color-text-secondary, #a1a1aa);
+  transition: all 0.2s ease;
+}
+
+.agenda-list-add-toggle-btn:hover {
+  border-color: rgba(139, 92, 246, 0.5);
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.08);
+}
+
+/* Formulário */
+.agenda-list-form {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: var(--radius-md, 12px);
+  border: 1px solid var(--color-border, #273244);
+}
+
+.agenda-list-input-time,
+.agenda-list-input-text {
+  padding: 12px;
+  border-radius: var(--radius-md, 12px);
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--color-text-primary, #f8fafc);
+  font: inherit;
+  outline: none;
+}
+
+.agenda-list-input-time {
+  width: 130px;
+}
+
+.agenda-list-input-text {
+  flex: 1;
+}
+
+.agenda-list-input-time:focus,
+.agenda-list-input-text:focus {
+  border-color: #8b5cf6;
+  outline: 2px solid rgba(139, 92, 246, 0.25);
+  outline-offset: 2px;
+}
+
+/* Botão "Adicionar" (Submit) */
+.agenda-list-submit-btn {
+  padding: 12px 20px;
+  background: #7c3aed;
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-md, 12px);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.agenda-list-submit-btn:hover {
+  background: #8b5cf6;
+  transform: translateY(-1px);
+}
+
+/* Lista de Itens */
+.agenda-items-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.agenda-empty-text {
+  font-size: var(--font-size-sm, 14px);
+  color: var(--color-text-secondary, #a1a1aa);
+  text-align: center;
+  padding: 24px;
+}
+
+.agenda-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: var(--radius-md, 12px);
+  border: 1px solid var(--color-border, #273244);
+  background: rgba(255, 255, 255, 0.03);
+  transition: all 0.2s ease;
+}
+
+.agenda-item:hover {
+  border-color: rgba(139, 92, 246, 0.4);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.agenda-item-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.agenda-item-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--font-size-sm, 14px);
+  font-weight: 600;
+  color: #c4b5fd;
+  background: rgba(139, 92, 246, 0.12);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid rgba(139, 92, 246, 0.25);
+}
+
+.agenda-item-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-primary, #f8fafc);
+}
+
+/* Botão de Excluir (Lixeira) */
+.agenda-item-delete-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--color-text-secondary, #a1a1aa);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: var(--radius-sm, 8px);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agenda-item-delete-btn:hover {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.3);
+}

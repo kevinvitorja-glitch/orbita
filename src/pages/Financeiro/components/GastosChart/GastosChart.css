@@ -1,0 +1,56 @@
+.gastos-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.gastos-chart-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gastos-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gastos-chart-header span {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.gastos-chart-header strong {
+  color: var(--color-primary);
+}
+
+.gastos-chart-bar {
+  width: 100%;
+  height: 12px;
+  background: var(--color-surface-hover);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.gastos-chart-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--color-primary),
+    var(--color-primary-light)
+  );
+  border-radius: inherit;
+  transition: width 0.3s ease;
+}
+
+.gastos-chart-item small {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+}
+
+.gastos-chart-empty {
+  text-align: center;
+  color: var(--color-text-secondary);
+  padding: 24px 0;
+}

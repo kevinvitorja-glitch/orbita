@@ -1,0 +1,84 @@
+.estatisticas-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md, 16px);
+  width: 100%;
+}
+
+.estatisticas-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--spacing-md, 16px);
+}
+
+.kpi-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpi-title {
+  font-size: var(--font-size-sm, 0.875rem);
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+.kpi-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-primary, inherit);
+}
+
+.kpi-value.success {
+  color: var(--color-success, #10b981);
+}
+
+.kpi-value.warning {
+  color: var(--color-warning, #f59e0b);
+}
+
+.kpi-subtext {
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary, #71717a);
+}
+
+.estatisticas-header-block {
+  margin-bottom: var(--spacing-md, 16px);
+}
+
+.estatisticas-header-block h2 {
+  font-size: 1.125rem;
+  margin: 0 0 4px 0;
+  color: var(--color-text-primary, inherit);
+}
+
+.estatisticas-header-block p {
+  font-size: 0.875rem;
+  margin: 0;
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+.estatisticas-summary-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  text-align: center;
+  padding-top: 8px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-item span {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary, #a1a1aa);
+}
+
+.summary-item strong {
+  font-size: 0.95rem;
+}
+
+.text-income { color: var(--color-success, #10b981); }
+.text-expense { color: var(--color-danger, #ef4444); }

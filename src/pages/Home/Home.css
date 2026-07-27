@@ -1,0 +1,16 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg, 20px);
+  padding: var(--spacing-md, 16px);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 80px; /* Garante espaço para a navbar inferior fixada */
+}
+
+/* Telas maiores (Tablet/Desktop) */
+@media (min-width: 768px) {
+  .home {
+    gap: var(--spacing-xl, 28px);
+  }
+}

@@ -1,0 +1,138 @@
+.daily-quote {
+
+  padding: var(--space-6);
+
+
+  background:
+  linear-gradient(
+    120deg,
+    rgba(139, 92, 246, 0.18),
+    var(--color-surface),
+    rgba(139, 92, 246, 0.08)
+  );
+
+ background-size: 200% 200%;
+
+ animation: orbitGlow 12s ease infinite;
+
+
+  border:
+  1px solid rgba(139, 92, 246, 0.25);
+
+
+  border-radius:
+
+    var(--radius-lg);
+
+
+  box-shadow:
+
+    var(--shadow-md);
+
+
+  text-align: center;
+
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+
+
+.daily-quote::before {
+
+  content: "✦";
+
+
+  position: absolute;
+
+
+  top: 12px;
+
+  left: 50%;
+
+
+  transform: translateX(-50%);
+
+
+  color:
+
+    var(--color-primary);
+
+
+  opacity: .7;
+
+
+  font-size: 1rem;
+
+}
+
+
+
+.daily-quote__text {
+
+
+  margin-top: var(--space-4);
+
+
+  margin-bottom: 0;
+
+
+  font-size: 1.15rem;
+
+
+  line-height: 1.7;
+
+
+  font-style: italic;
+
+
+  color:
+
+    var(--color-text);
+
+}
+
+
+
+.daily-quote__author {
+
+
+  display: block;
+
+
+  margin-top:
+
+    var(--space-4);
+
+
+  color:
+
+    var(--color-text-secondary);
+
+
+  font-size:
+
+    .85rem;
+
+}
+
+@keyframes orbitGlow {
+
+  0% {
+    background-position: 0% 50%;
+  }
+
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+
+  100% {
+    background-position: 0% 50%;
+  }
+
+}

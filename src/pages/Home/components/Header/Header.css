@@ -1,0 +1,54 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.header__greeting {
+  display: flex;
+  flex-direction: column;
+}
+
+.header__subtitle {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary, #a1a1aa);
+  font-weight: 400;
+}
+
+.header__greeting h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-primary, #f8fafc);
+  margin: 2px 0;
+}
+
+.header__date {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary, #a1a1aa);
+  margin: 0;
+}
+
+/* Avatar em Círculo Clicável */
+.header__profile-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+
+.header__profile-avatar:hover,
+.header__profile-avatar:active {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(167, 139, 250, 0.4);
+}
